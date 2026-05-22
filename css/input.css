@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-blue: #0f172a;
+  --color-blue-shade: #152032;
+  --color-light-blue: #3b82f6;
+  --color-purple: #a855f7;
+  --color-green: #22c55e;
+  --color-white: #fff;
+  --color-blue-shade-dark: #101b2d;
+  --color-gray-300: #d1d5db;
+}
+
+.navlink-active {
+  @apply text-purple;
+}
+
+
